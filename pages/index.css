@@ -2,3 +2,48 @@
 @import url(./blocks/skills.css);
 @import url(./blocks/projects.css);
 @import url(./blocks/contact.css);
+
+@font-face {
+  font-family: "archivo black";
+  src:
+    url(../fonts/ArchivoBlack-Regular.woff2) format("woff2"),
+    url(../fonts/ArchivoBlack-Regular.woff) format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "open sans";
+  src:
+    url(../fonts/OpenSans-Regular.woff2) format("woff2"),
+    url(../fonts/OpenSans-Regular.woff) format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "open sans";
+  src:
+    url(../fonts/OpenSans-Bold.woff2) format("woff2"),
+    url(../fonts/OpenSans-Bold.woff) format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "open sans";
+  src:
+    url(../fonts/OpenSans-SemiBold.woff2) format("woff2"),
+    url(../fonts/OpenSans-SemiBold.woff) format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+body {
+  font-family: "open sans", Arial;
+  font-size: 16px;
+  margin: 0;
+  color: #fff;
+  background: linear-gradient(to right, #06143a 0%, #0a0f1f 50%, #4a0a26 100%);
+}

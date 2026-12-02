@@ -1,1 +1,29 @@
+.hero__title {
+  font-family: "archivo black";
+  font-size: 56px;
+  color: #4f8cff;
+}
 
+.hero__role {
+  font-size: 20px;
+}
+
+.hero__description {
+  line-height: 1.5;
+}
+
+.hero__links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 0;
+}
+
+.hero__link {
+  color: #4f8cff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border: 1px solid #4f8cff;
+  border-radius: 8px;
+}
