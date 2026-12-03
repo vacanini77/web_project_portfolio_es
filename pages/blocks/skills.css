@@ -26,3 +26,17 @@
   width: 64px;
   height: 64px;
 }
+
+@media (max-width: 1023px) {
+  .skills {
+    padding: 80px 40px;
+  }
+}
+@media (max-width: 767px) {
+  .skills {
+    padding: 48px 20px;
+  }
+  .skills__title {
+    font-size: 24px;
+  }
+}

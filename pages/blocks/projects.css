@@ -34,6 +34,11 @@
   object-fit: cover;
   border-radius: 16px;
 }
+
+.projects__image:hover {
+  opacity: 0.6;
+}
+
 .projects__card-title {
   font-family: "archivo black";
   font-size: 24px;
@@ -54,4 +59,29 @@
 .projects__link-text {
   color: #4f8cff;
   text-decoration: none;
+  transition: 0.3s;
+}
+.projects__link-text:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+@media (max-width: 1023px) {
+  .projects {
+    padding: 80px 40px;
+  }
+}
+@media (max-width: 767px) {
+  .projects {
+    padding: 48px 20px;
+  }
+  .projects__title {
+    font-size: 24px;
+  }
+  .projects__list {
+    flex-direction: column;
+  }
+  .projects__card {
+    flex: none;
+    width: 100%;
+  }
 }

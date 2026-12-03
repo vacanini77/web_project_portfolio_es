@@ -20,6 +20,10 @@
   color: #ffffff;
 }
 
+.contact__email:hover {
+  color: #4f8cff;
+  text-decoration: underline;
+}
 .contact__links {
   display: flex;
   justify-content: center;
@@ -31,4 +35,21 @@
 .contact__image {
   width: 32px;
   height: 32px;
+}
+
+.contact__image:hover {
+  opacity: 0.6;
+}
+@media (max-width: 1023px) {
+  .contact {
+    padding: 80px 40px;
+  }
+}
+@media (max-width: 767px) {
+  .contact {
+    padding: 48px 20px;
+  }
+  .contact__title {
+    font-size: 24px;
+  }
 }
