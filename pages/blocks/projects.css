@@ -1,0 +1,57 @@
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 80px;
+}
+
+.projects__title {
+  font-family: "archivo black";
+  font-size: 32px;
+  color: #4f8cff;
+  margin: 0;
+}
+
+.projects__list {
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.projects__card {
+  gap: 16px;
+  width: 628px;
+  display: flex;
+  flex-direction: column;
+}
+.projects__image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.projects__card-title {
+  font-family: "archivo black";
+  font-size: 24px;
+  color: #4f8cff;
+  margin: 0;
+}
+
+.projects__description {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.projects__links {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.projects__link-text {
+  color: #4f8cff;
+  text-decoration: none;
+}
