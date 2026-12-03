@@ -24,9 +24,9 @@
 
 .projects__card {
   gap: 16px;
-  width: 628px;
   display: flex;
   flex-direction: column;
+  flex: 1;
 }
 .projects__image {
   width: 100%;
